@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b2vocmgvhu74d"]
+
+[ext_resource type="Texture2D" uid="uid://c84trhptsw1mp" path="res://circle.png" id="1_j0i48"]
+[ext_resource type="Script" uid="uid://duxkb7g7n3wi4" path="res://closing_circle.gd" id="2_nll1x"]
+
+[node name="Node2D" type="Node2D" unique_id=1459997117]
+
+[node name="Closing Circle" type="Sprite2D" parent="." unique_id=293799858]
+scale = Vector2(3, 3)
+texture = ExtResource("1_j0i48")
+script = ExtResource("2_nll1x")
+
+[node name="Target Circle" type="Sprite2D" parent="." unique_id=1272055747]
+texture = ExtResource("1_j0i48")
