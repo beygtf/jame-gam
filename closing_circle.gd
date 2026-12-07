@@ -2,6 +2,7 @@ extends Sprite2D
 
 var rage_meter
 var speed = 2
+var speed_change = 0.5
 #the target size the player should press space at
 var target = 1
 #how far away from the target you can press space
@@ -22,14 +23,14 @@ func _process(delta: float) -> void:
 			scale.y = 3
 			rage_meter.rage -= 5
 			if speed > 1.5:
-				speed -= 0.25
+				speed -= speed_change
 		else: 
 			scale.x = 3
 			scale.y = 3
 			rage_meter.rage += 5
-			speed += 0.25
+			speed += speed_change
 	if scale.x <= target - tolerance:
 		scale.x = 3
 		scale.y = 3
 		rage_meter.rage += 5
-		speed += 0.25
+		speed += speed_change
