@@ -36,7 +36,7 @@ texture_progress = SubResource("GradientTexture1D_yytfw")
 script = ExtResource("1_ig7tw")
 
 [node name="Circle" parent="." unique_id=1459997117 instance=ExtResource("2_0xm2m")]
-position = Vector2(576, 576)
+position = Vector2(576, 512)
 scale = Vector2(0.3, 0.3)
 
 [node name="Heart" type="Sprite2D" parent="." unique_id=68872857]

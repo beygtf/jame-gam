@@ -11,4 +11,6 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if rage < 0:
 		rage = 0
+	if rage > 100:
+		rage = 100
 	value = rage
