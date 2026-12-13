@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://qsfx4rlakrtn"]
 
 [ext_resource type="Script" uid="uid://pn8t30ac0v31" path="res://main_menu.gd" id="1_06t4h"]
+[ext_resource type="Texture2D" uid="uid://ux48hx3etrdi" path="res://pixilart-drawing (34).png" id="2_7vrkn"]
+[ext_resource type="Texture2D" uid="uid://7uium3xj1qtq" path="res://pixilart-drawing (35).png" id="2_jix8l"]
+[ext_resource type="Texture2D" uid="uid://biulgm4yuaip5" path="res://pixil-layer-Backgroun2d.png" id="3_jix8l"]
 
 [node name="Main Menu" type="Control" unique_id=386859108]
 layout_mode = 3
@@ -11,21 +14,35 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_06t4h")
 
-[node name="Button" type="Button" parent="." unique_id=94439362]
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=680434883]
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 648.0
+texture = ExtResource("2_jix8l")
+
+[node name="Button" type="TextureButton" parent="." unique_id=2018436967]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -206.0
-offset_top = -60.0
-offset_right = 206.0
-offset_bottom = 60.0
+offset_left = -536.0
+offset_top = -76.0
+offset_right = -152.0
+offset_bottom = 252.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_default_cursor_shape = 2
-theme_override_font_sizes/font_size = 50
-text = "Start"
+texture_normal = ExtResource("3_jix8l")
+stretch_mode = 0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2093307257]
+layout_mode = 0
+offset_left = 608.0
+offset_top = -32.0
+offset_right = 1144.0
+offset_bottom = 504.0
+texture = ExtResource("2_7vrkn")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

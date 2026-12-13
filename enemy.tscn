@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dgytikexhifu3"]
+
+[ext_resource type="Script" uid="uid://dhjitlfswyuji" path="res://enemy.gd" id="1_4gyqm"]
+[ext_resource type="Texture2D" uid="uid://biu5yckxg2fov" path="res://pixilart-drawing (36).png" id="2_4gyqm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ywxc3"]
+size = Vector2(35, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ynfqq"]
+size = Vector2(40, 64)
+
+[node name="enemy" type="CharacterBody2D" unique_id=1084657211]
+script = ExtResource("1_4gyqm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1690191782]
+texture = ExtResource("2_4gyqm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=49165163]
+position = Vector2(-4.5, 0)
+shape = SubResource("RectangleShape2D_ywxc3")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1197047420]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2036767513]
+position = Vector2(-4, 0)
+shape = SubResource("RectangleShape2D_ynfqq")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
