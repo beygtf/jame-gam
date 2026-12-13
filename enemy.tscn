@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dhjitlfswyuji" path="res://enemy.gd" id="1_4gyqm"]
 [ext_resource type="Texture2D" uid="uid://biu5yckxg2fov" path="res://pixilart-drawing (36).png" id="2_4gyqm"]
+[ext_resource type="Texture2D" uid="uid://cwqukg0fv35pu" path="res://unsatisfied-customer-pixilart.png" id="2_qi2p4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ywxc3"]
 size = Vector2(35, 60)
@@ -11,6 +12,7 @@ size = Vector2(40, 64)
 
 [node name="enemy" type="CharacterBody2D" unique_id=1084657211]
 script = ExtResource("1_4gyqm")
+hit_sprite = ExtResource("2_qi2p4")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1690191782]
 texture = ExtResource("2_4gyqm")
